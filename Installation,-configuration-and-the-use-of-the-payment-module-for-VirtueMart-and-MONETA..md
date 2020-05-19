@@ -1,38 +1,30 @@
 
 ## Introduction
 
-This manual is for the installation, configuration and the use of the payment module for VirtueMmart and BOIPA.
+This manual is for the installation, configuration and the use of the payment module for VirtueMmart and MONETA.
 
 **System requirements:**
 
 - Joomla version 3.8.3+, refer to [https://docs.joomla.org/J3.x:Installing\_Joomla](https://docs.joomla.org/J3.x:Installing_Joomla)
 - PHP 7.0 +, refer to [https://www.php.net/downloads.php](https://www.php.net/downloads.php)
 - VirtueMart version 3.2.6 +, refer to [https://virtuemart.net/downloads](https://virtuemart.net/downloads)
-- BOIPA Merchant ID / password
-- BOIPA payment plugin distribution.
+- MONETA Merchant ID / password
+- MONETA payment plugin distribution.
 
 **Before we dive into installation part, we have the below assumptions:**
 
 - You have installed Joomla and VirtueMart properly
 - You have Joomla administrator login details
-- Your VirtueMart website MUST be accessible on internet with below URL format:
 
-[http://www.your\_ecommerce\_domain.com/anything](http://www.your_ecommerce_domain.com/anything) or http://your\_public\_ip:port/anything
-
-The following are not supported by the plugin:
-
-http://localhost:anyport/anything or [http://127.0.0.1/anything](http://127.0.0.1/anything)
-
-_There's a server-to-server transmission between IPG gateway and the VirtueMart website__._ _When transaction completes on IPG gateway, the gateway will notify merchant's VirtueMart website asynchronously via HTTP post. If the website is not visible to IPG gateway, the HTTP post will fail. This results in the payment data in VirtueMart inconsistent._
 
 **Notes** :
 
 - We recommend before getting started you take a full backup of your website.
-- Installation &amp; screenshots are based on VirtueMart 3.2.6 and Joomla 3.8.3 version
+- Installation & screenshots are based on VirtueMart 3.2.6 and Joomla 3.8.3 version
 
 ## Installation & Configuration
 
-1. Install the plugin (BOIPA.zip) like any Joomla extension by going to Extensions \> Manage \> Install
+1. Install the plugin (MONETA.zip) like any Joomla extension by going to Extensions \> Manage \> Install
 
  ![](https://github.com/learyeoin/media/blob/master/VirtueInstall1.png)
 
@@ -44,15 +36,15 @@ _There's a server-to-server transmission between IPG gateway and the VirtueMart 
 
 ![](https://github.com/learyeoin/media/blob/master/components.png)
 
-4. Click the 'New' button and you will see the screen below. On this screen give your payment any name that is relevant to your customer e.g. "Credit Card Payment". Set Published to Yes, select your currency and ensure that the payment method "BOIPA" is selected, then click the green button 'Save' button.
+4. Click the 'New' button and you will see the screen below. On this screen give your payment any name that is relevant to your customer e.g. "Credit Card Payment". Set Published to Yes, select your currency and ensure that the payment method "MONETA" is selected, then click the green button 'Save' button.
 
 ![](https://github.com/learyeoin/media/blob/master/VirtueMonetaNew.PNG)
 
 5. Once the page reloads you will see the following form fields which must be populated. Please enter them with below values and click 'Save' button. All fields are required.
 
--  BOIPA Merchant ID: (replace with your merchant ID, should be 3 digits e.g. 666)
--  BOIPA API password: (replace with your API password, should be 4 digits e.g. 1234)
--  BOIPA Payment Brand ID: (replace with your brand ID, should be 1 digit e.g. 1)
+-  MONETA Merchant ID: (replace with your merchant ID, should be 3 digits e.g. 666)
+-  MONETA API password: (replace with your API password, should be 4 digits e.g. 1234)
+-  MONETAPayment Brand ID: (replace with your brand ID, should be 1 digit e.g. 1)
 - Sandbox should be set to Yes when testing and No when putting live
 ![](https://github.com/learyeoin/media/blob/master/virtueMonetaConfig.PNG)
 It is now installed, and you can begin testing. 
@@ -78,12 +70,12 @@ To carry out a refund is simple.
 ## Test & Live Credentials
 
 - **Sandbox** should be set to Yes when testing and No when putting live
-- **BOIPA Merchant ID:** (replace with your merchant ID, should be 3 digits e.g. 666)
-- **BOIPA API password:** (replace with your API password, should be 4 digits e.g. 1234)
-- **BOIPA Brand ID:** (replace with your brand ID, should be 1 digit e.g. 1)
+- **MONETA Merchant ID:** (replace with your merchant ID, should be 3 digits e.g. 666)
+- **MONETAAPI password:** (replace with your API password, should be 4 digits e.g. 1234)
+- **MONETABrand ID:** (replace with your brand ID, should be 1 digit e.g. 1)
 - **Merchant Country?** 
 - **Payment Mode?** Redirect, iFrame or HostedPayPage.
-- **VMPAYMENT_BOIPA_TRANSACTION_TYPE?** Can choose between Auth & Capture or just Auth
+- **Transaction Type?** Can choose between Auth Capture or Auth Only
 - **Order Status for Pending transactions:** Pending
 - **Order Status for Successful transactions:** Confirmed
 - **Order Status for Failed transactions:** Cancelled
@@ -105,7 +97,7 @@ Yes, for a couple of reasons:
 - To test live transactions without your own SSL/TLS certificate, you could host your site with a provider that provides a secure subdomain.
 - Testing
 
-IPG will provide you with an easy test setup before going live.
+MONETA will provide you with an easy test setup before going live.
 
 
 
