@@ -46,7 +46,7 @@ _There's a server-to-server transmission between IPG gateway and the VirtueMart 
 
 4. Click the 'New' button and you will see the screen below. On this screen give your payment any name that is relevant to your customer e.g. "Credit Card Payment". Set Published to Yes, select your currency and ensure that the payment method "BOIPA" is selected, then click the green button 'Save' button.
 
-![](https://github.com/learyeoin/media/blob/master/VirtueBoipaNew.PNG)
+![](https://github.com/learyeoin/media/blob/master/VirtueMonetaNew.PNG)
 
 5. Once the page reloads you will see the following form fields which must be populated. Please enter them with below values and click 'Save' button. All fields are required.
 
@@ -54,12 +54,8 @@ _There's a server-to-server transmission between IPG gateway and the VirtueMart 
 -  BOIPA API password: (replace with your API password, should be 4 digits e.g. 1234)
 -  BOIPA Payment Brand ID: (replace with your brand ID, should be 1 digit e.g. 1)
 - Sandbox should be set to Yes when testing and No when putting live
-![](https://github.com/learyeoin/media/blob/master/VirtueBOIPAConfig.PNG)
+![](https://github.com/learyeoin/media/blob/master/virtueMonetaConfig.PNG)
 It is now installed, and you can begin testing. 
-
-![](RackMultipart20200518-4-xdaxee_html_dbcaaed29c20a82a.png)
-
-![](RackMultipart20200518-4-xdaxee_html_c8676c993c013da0.png)
 
 ## Refund
 
